@@ -1,18 +1,16 @@
 # Workflows- should have a name
-
 # job - should be inside the workflow
-
 # steps - should be inside the job
+# actions - should be inside the step
 
-# actions - should be inside the steps
 name: Hello 
 
 on: # when the workflow should be run
   workflow_dispatch: # This allows us to manually run the workflow !   
 
   # push:   # This will run the job when there is push on the branch
-
   # pull_request: # # This will run the job when there is push on the branch
+  
 jobs: 
 
   say_hello:
