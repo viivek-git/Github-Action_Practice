@@ -3,6 +3,11 @@ name: CICD
 on:
   workflow_dispatch:
 
+  workflow_run:
+    workflows: [Hello]
+    types: [completed]
+    branches: [main]
+
 jobs:
   code:
     runs-on: ubuntu-latest
