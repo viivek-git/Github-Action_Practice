@@ -15,4 +15,4 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: deploy the app
-              run: echo "Application is in the Deployment process"
+              run: echo "Application is Deploying !!"
