@@ -17,6 +17,10 @@ jobs:
 
     runs-on: ubuntu-latest
     steps: 
+
+      - name: chechkout
+        uses: actions/checkout@v7
+
       - name: Print hello world
         run: echo "Hey vivek , welcome to github actions"
 
