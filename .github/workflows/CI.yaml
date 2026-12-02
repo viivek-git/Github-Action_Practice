@@ -1,21 +1,3 @@
-# name: CI file
-
-# on:
-#     workflow_dispatch:
-#     push:
-#         branches: [main]
-
-# jobs:
-#     code-cloning:
-#         runs-on: ubuntu-latest
-#         steps:
-#             - name: clone the repo
-#               uses: actions/checkout@v4
-
-#             - name: Print the value
-#               run: echo "Hello from the CI pipeline"
-
-
 name: CI file
 
 on:
