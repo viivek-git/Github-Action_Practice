@@ -3,11 +3,11 @@ name: CD file
 on:
   workflow_run:
     workflows:
-      - CI file
+      - "CI file"
     types:
-      - completed
+      - "completed"
     branches:
-      - main
+      - "main"
 
 jobs:
   code-deploy:
