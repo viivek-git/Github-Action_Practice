@@ -25,4 +25,4 @@ jobs:
         run: echo "Hey vivek , welcome to github actions"
 
       - name: run the hello-myself yaml
-        uses: ./.github/workflows/hello-myself.yaml
+        uses: ./.github/workflows/hello-myself
