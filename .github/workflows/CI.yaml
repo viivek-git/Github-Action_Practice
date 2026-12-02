@@ -1,4 +1,4 @@
-name: CICD file
+name: CI file
 
 on:
     workflow_dispatch:
