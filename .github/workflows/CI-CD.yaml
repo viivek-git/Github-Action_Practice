@@ -2,6 +2,8 @@ name: CICD file
 
 on:
     workflow_dispatch:
+    push:
+        branches: [main]
 
 jobs:
     code-cloning:
