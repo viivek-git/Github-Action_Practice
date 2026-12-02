@@ -8,5 +8,8 @@ jobs:
     greet_user:
         runs-on: ubuntu-latest
         steps:
+            - name: chechkout
+              uses: actions/checkout@v7
+              
             - name: greet user
               run: echo " Hey wokflowcall is done "
