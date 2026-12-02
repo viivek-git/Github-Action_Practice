@@ -2,12 +2,9 @@ name: CD file
 
 on:
   workflow_run:
-    workflows:
-      - "CI file"
-    types:
-      - "completed"
-    branches:
-      - "main"
+    workflows: ["CI file"]
+    types: ["completed"]
+    branches: ["main"]
 
 jobs:
   code-deploy:
