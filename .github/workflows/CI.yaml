@@ -10,4 +10,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: clone the repo
-              uses: actions/checkout@v7
+              uses: actions/checkout@v4
+
+            - name: Print the value
+              run: echo "Hello from the CI pipeline"
