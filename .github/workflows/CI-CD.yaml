@@ -1,0 +1,11 @@
+name: CICD file
+
+on:
+    workflow_dispatch:
+
+jobs:
+    code-cloning:
+        runs-on: ubuntu-latest
+        steps:
+            - name: clone the repo
+              uses: actions/checkout@v7
