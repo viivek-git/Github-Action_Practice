@@ -1,18 +1,37 @@
+# name: CD file
+
+# on:
+#     workflow_run:
+#         workflows:
+#             - CI file
+#         types: 
+#             - completed
+#         branches: 
+#             - main
+
+# jobs:
+#     code-deploy:
+        # if: ${{ github.event.workflow_run.conclusion == 'success'}} 
+#         runs-on: ubuntu-latest
+#         steps:
+#             - name: deploy the app
+#               run: echo "Application is Deploying !!"
+
 name: CD file
 
 on:
-    workflow_run:
-        workflows:
-            - CI file
-        types: 
-            - completed
-        branches: 
-            - main
+  workflow_run:
+    workflows:
+      - CI file
+    types:
+      - completed
+    branches:
+      - main
 
 jobs:
-    code-deploy:
-        if: ${{ github.event.workflow_run.conclusion == 'success'}}
-        runs-on: ubuntu-latest
-        steps:
-            - name: deploy the app
-              run: echo "Application is Deploying !!"
+  code-deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy the app
+        run: echo "Application is Deploying !! "
