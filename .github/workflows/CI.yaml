@@ -13,4 +13,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Print the value
-        run: echo "Hello from the CI pipeline"
+        run: echo "Hello from the CI pipeline !!"
