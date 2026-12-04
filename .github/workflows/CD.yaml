@@ -13,3 +13,6 @@ jobs:
     steps:
       - name: deploy the app
         run: echo "Application is Deploying !! "
+
+      - name: Print the name
+        run: echo " Vivek Bagul "
