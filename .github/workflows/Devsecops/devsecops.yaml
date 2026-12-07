@@ -1,0 +1,14 @@
+name: DevSecOps 
+
+on: 
+    push:
+        branches: [main]
+
+jobs:
+    # git secret leak scanning 
+    git_leak_check:
+        uses: ./.github/workflows/gitleaks.yaml
+
+    # security scanning with 
+    security_scan: 
+        uses: ./.github/workflows/security_scan.yaml    

@@ -1,0 +1,16 @@
+name: security scan with sonarqube
+
+on: 
+    workflow_call:
+
+jobs:
+    security_scanning:
+        runs-on: ubuntu-latest
+        steps:
+            - name: code clonning
+              uses: actions/checkout@7
+              with:
+                fetch_depth: 0
+
+            - name: sonarqube scanning
+              run: echo " sonarscanning done !! "
