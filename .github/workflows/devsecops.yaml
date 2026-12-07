@@ -11,4 +11,5 @@ jobs:
 
     # security scanning with 
     security_scan: 
+        needs: [ git_leak_check ]
         uses: ./.github/workflows/security_scan.yaml    
