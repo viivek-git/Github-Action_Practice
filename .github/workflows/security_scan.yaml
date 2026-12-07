@@ -8,7 +8,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: code clonning
-              uses: actions/checkout@7
+              uses: actions/checkout@4
               with:
                 fetch_depth: 0
 
